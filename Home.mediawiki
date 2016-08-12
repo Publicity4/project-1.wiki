@@ -1,0 +1,16 @@
+Welcome to the project-1 wiki!
+
+OK. here is an outline of the project:
+what is the fundamental idea / application:
+
+The final product will enable independent musical artists to present their recorded songs globally to professionals working as music-journalists (radio, tv, print) or live-promoters, party-organizers or in the music industry.
+
+- a database containing all press and live people worldwide
+- a possibility to enter your artist or music professional profile
+- a possibility to listen to and rate songs
+- a possibility to Monitor who has listened and what was his/her Ratings
+- a possibility to get in touch
+
+in a way linkedin for music professionals ... 
+    
+
